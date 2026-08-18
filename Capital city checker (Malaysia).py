@@ -14,7 +14,7 @@ states = {"JOHOR" : "Johor Bahru",
          "SARAWAK" : "Kuching"}
 
 
-while True: # To loop the promt
+while True: # To loop the prompt if input is blank
     state = input("What is your state?: ").upper() # To prompt user to enter their state
 
     if state != "":
